@@ -17,6 +17,8 @@ export interface Unit {
   /** Absent entirely on an occupied unit. */
   deposit?: string;
   lease_term: string;
+  /** Published term, not a screening standard: how soon the lease must start. */
+  lease_commencement: string;
   available_long: string;
   available_short: string;
   available_label: string;

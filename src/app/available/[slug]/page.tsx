@@ -73,6 +73,7 @@ export default async function UnitPage({ params }: PageProps) {
   // policy. Both strings come from unit.json, the same source the packet prints.
   const terms: { label: string; value: string; note?: string; noteLabel?: string }[] = [
     { label: "Lease term", value: unit.lease_term },
+    { label: "Lease start", value: unit.lease_commencement },
     { label: "Tenant pays", value: unit.utilities_tenant },
     { label: "Included", value: unit.utilities_landlord },
     { label: "Pets", value: unit.pet_policy, note: unit.assistance_animal_notice,
