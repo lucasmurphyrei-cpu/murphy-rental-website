@@ -19,6 +19,16 @@ const dmSerif = DM_Serif_Display({
   display: "swap",
 });
 
+// The link-preview image: what Facebook, iMessage and WhatsApp show when the site is
+// shared. Without it scrapers fall back to the largest image on the page, which made a
+// bare duplex photo the business card. Rendered by engines/packet/render_og_card.py.
+const OG_CARD = {
+  url: "/brand/og-card.png",
+  width: 1200,
+  height: 630,
+  alt: "Murphy Rental Property Management \u2014 quality rentals with fair prices in Milwaukee, Wisconsin",
+};
+
 export const metadata: Metadata = {
   title: {
     default: "Murphy Rental Property Management | Milwaukee, WI",
@@ -31,6 +41,11 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "Murphy Rental Property Management",
+    images: [OG_CARD],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [OG_CARD],
   },
 };
 
