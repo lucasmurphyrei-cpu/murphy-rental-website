@@ -24,13 +24,20 @@ export default function QuietHoursPage() {
           <h2 className="text-lg font-semibold">Quiet Hours</h2>
         </div>
         <div className="rounded-xl bg-navy/5 border border-navy/10 p-5 mb-4 text-center">
-          <p className="text-3xl font-bold text-navy">10:00 PM &ndash; 8:00 AM</p>
-          <p className="text-sm text-muted-text mt-1">Nightly quiet hours (or per lease)</p>
+          <p className="text-3xl font-bold text-navy">9:00 PM &ndash; 7:00 AM</p>
+          <p className="text-sm text-muted-text mt-1">Every day &middot; City of Milwaukee ordinance hours (&sect; 80-60)</p>
         </div>
-        <p className="text-sm text-body leading-relaxed">
-          During quiet hours, keep noise to a level that cannot be heard from other units.
-          This includes music, television, conversations, and any activities that could disturb your neighbor.
-        </p>
+        <div className="text-sm text-body leading-relaxed space-y-2">
+          <p>
+            During quiet hours, keep down anything that carries through a shared wall, floor or ceiling &mdash;
+            music, television, conversations, and any activity that could disturb your neighbor.
+          </p>
+          <p>
+            <span className="font-semibold text-heading">Lawn equipment:</span> no mower, trimmer, leaf blower or other
+            power lawn equipment before 8:00 AM or after 9:00 PM (&sect; 80-67-4). Snow removal equipment is exempt &mdash;
+            clear snow at any hour.
+          </p>
+        </div>
       </div>
 
       {/* Expectations */}
