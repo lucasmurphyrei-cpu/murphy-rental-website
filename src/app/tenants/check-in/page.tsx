@@ -55,8 +55,9 @@ export default function CheckInPage() {
           <Camera className="h-5 w-5 text-navy mb-3" />
           <p className="text-sm font-semibold text-heading mb-1">Photos help</p>
           <p className="text-sm text-body">
-            You can attach up to ten per room. A photo settles an argument that words
-            alone might not.
+            Up to ten per room. Tap <span className="font-medium">Add file</span>, then{" "}
+            <span className="font-medium">Browse</span> &mdash; your phone will offer to
+            take one right there, so you can shoot as you walk.
           </p>
         </div>
         <div className="rounded-2xl border border-border/50 p-5">
