@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 const hubCards = [
   { label: "Pay Rent", href: "/tenants/pay-rent", icon: "CreditCard", description: "Make your monthly rent payment through our secure online portal." },
   { label: "Maintenance", href: "/tenants/maintenance", icon: "Wrench", description: "Submit a maintenance request with photos and track its status." },
+  { label: "Check-In Sheet", href: "/tenants/check-in", icon: "ClipboardCheck", description: "New tenant? Record the condition of your unit \u2014 it protects your deposit." },
   { label: "Property Care", href: "/tenants/property-care", icon: "Home", description: "Seasonal tips and guidelines to keep your unit in great shape." },
   { label: "Resources", href: "/tenants/resources", icon: "BookOpen", description: "Local utilities, city services, renters insurance, and move-in/out info." },
   { label: "Pet Policy", href: "/tenants/pet-policy", icon: "PawPrint", description: "Current pet policy, conditions, and documentation requirements." },
