@@ -71,8 +71,8 @@ const faqs = [
     a: `The security deposit equals ${PROPERTY.securityDeposit}. It\u2019s returned within 21 days of move-out, minus deductions for damages beyond normal wear and tear, per Wisconsin ATCP 134.`,
   },
   {
-    q: "What is renters insurance and do I need it?",
-    a: "Renters insurance covers your personal belongings and liability. It costs about $10\u2013$20/month. The lease recommends it but does not require it. We strongly encourage it.",
+    q: "Is renters insurance required?",
+    a: "Yes. Renters insurance is required. Your policy must carry at least $100,000 in personal liability coverage and list Murphy Rental Property Management as an additional interest, so we\u2019re notified if it lapses. Proof of coverage is due before move-in, and the policy must stay active for your whole tenancy. You choose the insurer; it typically costs about $10\u2013$20/month.",
   },
   {
     q: "Where do I park?",

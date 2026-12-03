@@ -90,7 +90,7 @@ export default function ResourcesPage() {
           </div>
           <div className="text-sm text-body space-y-2">
             <p>Renters insurance covers your personal belongings, liability, and temporary living expenses if something goes wrong. It typically costs <span className="font-semibold text-heading">$10–$20/month</span>.</p>
-            <p>Your lease recommends (but does not require) renters insurance. We strongly encourage it.</p>
+            <p><span className="font-semibold text-heading">Renters insurance is required.</span> Your policy must include at least <span className="font-semibold text-heading">$100,000 in personal liability coverage</span> and list Murphy Rental Property Management as an <span className="font-semibold text-heading">additional interest</span> (so we&rsquo;re notified if the policy lapses). Proof of coverage is due before move-in, and the policy must stay active for your whole tenancy. You choose the insurer.</p>
             <p className="text-muted-text">Compare options:</p>
             <ul className="space-y-1">
               <li><a href="https://www.nerdwallet.com/article/insurance/best-renters-insurance" target="_blank" rel="noopener noreferrer" className="text-navy font-medium hover:text-amber transition-colors duration-200">NerdWallet — Best Renters Insurance</a></li>
