@@ -10,14 +10,12 @@
       "beds": "3",
       "baths": "1",
       "sqft": "962",
-      "status": "vacant",
-      "rent": "$1,500",
-      "deposit": "$3,000",
+      "status": "occupied",
       "lease_term": "1 year",
       "lease_commencement": "The lease must commence within 14 days of application approval, or on the advertised availability date, whichever is later. The date the lease starts and rent begins is separate from the date you physically move in — a later physical move-in is fine.",
-      "available_long": "Now",
-      "available_short": "Now",
-      "available_label": "Available",
+      "available_long": "Currently rented — ask to be notified",
+      "available_short": "Rented",
+      "available_label": "Status",
       "utilities_tenant": "Electricity (heat & A/C), gas",
       "utilities_landlord": "Water, sewer, trash & recycling",
       "pet_policy": "Cats allowed, maximum of two. Pet deposit $250, plus $25 per month per cat. No dogs.",
@@ -25,10 +23,9 @@
       "uniform_application_notice": "These are the standards for this home. Every applicant is held to the same standards. If you do not meet them, you will not be approved.",
       "measurement_notice": "Square footage from a CubiCasa floor plan. Measurements deemed reliable but not guaranteed.",
       "showing_notice": "Showings are by appointment, one household at a time. Book a time and I will confirm it with you directly before the showing. There is no fee and no application required to view the unit — you apply after you have seen it.",
-      "showing_url": "https://calendly.com/lucasmurphyrei/lower-unit-showing",
-      "apply_url": "https://www.apartments.com/3463-n-98th-st-milwaukee-wi/9lvptr7/",
+      "showing_url": "",
+      "apply_url": "",
       "move_in_funds_notice": "Cashier's check or money order. Where a housing authority pays part of the rent, the authority pays its portion directly, on its own schedule; this applies to the tenant's portion only.",
-      "move_in_total": "$4,500 — first month's rent $1,500 plus security deposit $3,000",
       "features": [
         "New luxury vinyl plank flooring throughout",
         "Updated kitchen with stainless appliances",
@@ -62,155 +59,9 @@
           "alt": "Exterior Front",
           "width": 1600,
           "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/02-kitchen-1.jpg",
-          "thumb": "/units/lower-unit/thumbs/02-kitchen-1.jpg",
-          "alt": "Kitchen",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/03-kitchen-2.jpg",
-          "thumb": "/units/lower-unit/thumbs/03-kitchen-2.jpg",
-          "alt": "Kitchen",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/04-kitchen-3.jpg",
-          "thumb": "/units/lower-unit/thumbs/04-kitchen-3.jpg",
-          "alt": "Kitchen",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/05-bathroom-1.jpg",
-          "thumb": "/units/lower-unit/thumbs/05-bathroom-1.jpg",
-          "alt": "Bathroom",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/06-bathroom-2.jpg",
-          "thumb": "/units/lower-unit/thumbs/06-bathroom-2.jpg",
-          "alt": "Bathroom",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/07-living-room-1.jpg",
-          "thumb": "/units/lower-unit/thumbs/07-living-room-1.jpg",
-          "alt": "Living Room",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/08-living-room-2.jpg",
-          "thumb": "/units/lower-unit/thumbs/08-living-room-2.jpg",
-          "alt": "Living Room",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/09-living-room-3.jpg",
-          "thumb": "/units/lower-unit/thumbs/09-living-room-3.jpg",
-          "alt": "Living Room",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/10-living-room-4.jpg",
-          "thumb": "/units/lower-unit/thumbs/10-living-room-4.jpg",
-          "alt": "Living Room",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/11-living-room-5.jpg",
-          "thumb": "/units/lower-unit/thumbs/11-living-room-5.jpg",
-          "alt": "Living Room",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/12-primary-bedroom-1.jpg",
-          "thumb": "/units/lower-unit/thumbs/12-primary-bedroom-1.jpg",
-          "alt": "Primary Bedroom",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/13-primary-bedroom-2.jpg",
-          "thumb": "/units/lower-unit/thumbs/13-primary-bedroom-2.jpg",
-          "alt": "Primary Bedroom",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/14-primary-bedroom-3.jpg",
-          "thumb": "/units/lower-unit/thumbs/14-primary-bedroom-3.jpg",
-          "alt": "Primary Bedroom",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/15-2nd-bedroom-1.jpg",
-          "thumb": "/units/lower-unit/thumbs/15-2nd-bedroom-1.jpg",
-          "alt": "2nd Bedroom",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/16-2nd-bedroom-2.jpg",
-          "thumb": "/units/lower-unit/thumbs/16-2nd-bedroom-2.jpg",
-          "alt": "2nd Bedroom",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/17-3rd-bedroom-1.jpg",
-          "thumb": "/units/lower-unit/thumbs/17-3rd-bedroom-1.jpg",
-          "alt": "3rd Bedroom",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/18-3rd-bedroom-2.jpg",
-          "thumb": "/units/lower-unit/thumbs/18-3rd-bedroom-2.jpg",
-          "alt": "3rd Bedroom",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/19-3rd-bedroom-3.jpg",
-          "thumb": "/units/lower-unit/thumbs/19-3rd-bedroom-3.jpg",
-          "alt": "3rd Bedroom",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/20-smart-thermostat.jpg",
-          "thumb": "/units/lower-unit/thumbs/20-smart-thermostat.jpg",
-          "alt": "Smart Thermostat",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "src": "/units/lower-unit/21-exterior-backyard.jpg",
-          "thumb": "/units/lower-unit/thumbs/21-exterior-backyard.jpg",
-          "alt": "Exterior Backyard",
-          "width": 1600,
-          "height": 1200
         }
       ],
-      "floorplan": {
-        "src": "/units/lower-unit/22-floor-plan.png",
-        "thumb": "/units/lower-unit/thumbs/22-floor-plan.png",
-        "alt": "Floor Plan",
-        "width": 1600,
-        "height": 1200
-      },
+      "floorplan": null,
       "hero": {
         "src": "/units/lower-unit/01-exterior-front.jpg",
         "thumb": "/units/lower-unit/thumbs/01-exterior-front.jpg",

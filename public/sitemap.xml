@@ -85,11 +85,5 @@
     <priority>0.6</priority>
   </url>
   <!-- units:start -->
-  <url>
-    <loc>https://www.murphyrentalpropertymanagement.com/available/lower-unit</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
   <!-- units:end -->
 </urlset>
