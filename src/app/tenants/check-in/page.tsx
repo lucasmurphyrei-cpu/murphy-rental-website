@@ -8,10 +8,16 @@ export const metadata: Metadata = {
     "Record the condition of your unit when you move in. What you report here can't be charged against your security deposit later.",
 };
 
-// Set in .env.local once engines/sheets/apps_script/check_in_sheet.gs has been run —
-// it logs the published URL. Empty means the form isn't live yet, and the page says
-// so rather than rendering a button that goes nowhere.
-const FORM_URL = process.env.NEXT_PUBLIC_CHECKIN_FORM_URL ?? "";
+// The published check-in form. Hardcoded rather than env-only on purpose: a
+// published Google Form URL is public by design — it is the link we hand to
+// tenants — so there is nothing to protect, and keeping it here means the page
+// works the moment it deploys instead of depending on a dashboard variable
+// being set first. NEXT_PUBLIC_CHECKIN_FORM_URL still overrides it, which is
+// what a second property or a replacement form would use.
+// Regenerate with engines/sheets/apps_script/check_in_sheet.gs; it logs the URL.
+const PUBLISHED_FORM =
+  "https://docs.google.com/forms/d/e/1FAIpQLSeIfPEcAduYD8uCg8PCRE46JwMnFYv2cWrW3-HpXYgoXN63TA/viewform";
+const FORM_URL = process.env.NEXT_PUBLIC_CHECKIN_FORM_URL || PUBLISHED_FORM;
 
 export default function CheckInPage() {
   return (
