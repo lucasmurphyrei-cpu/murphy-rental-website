@@ -64,6 +64,15 @@ export const FORMSPREE = {
     process.env.NEXT_PUBLIC_FORMSPREE_SIGNIN ||
     process.env.NEXT_PUBLIC_FORMSPREE_INQUIRY ||
     "placeholder",
+  // Falls back to the maintenance form, which is the one endpoint verified
+  // end to end (submitted 2026-12-06, email received). A forwarding address
+  // starts a 21-day statutory clock, so it must reach a mailbox that is known
+  // to work rather than one that is merely configured. Split it out by setting
+  // NEXT_PUBLIC_FORMSPREE_MOVEOUT once a dedicated form exists.
+  moveOut:
+    process.env.NEXT_PUBLIC_FORMSPREE_MOVEOUT ||
+    process.env.NEXT_PUBLIC_FORMSPREE_MAINTENANCE ||
+    "placeholder",
 } as const;
 
 export const EMERGENCY_CONTACTS = {

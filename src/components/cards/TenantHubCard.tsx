@@ -9,6 +9,7 @@ import {
   Users,
   HelpCircle,
   ClipboardCheck,
+  KeyRound,
 } from "lucide-react";
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
@@ -21,6 +22,7 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Users,
   HelpCircle,
   ClipboardCheck,
+  KeyRound,
 };
 
 interface TenantHubCardProps {
