@@ -1,27 +1,23 @@
 import { Quote } from "lucide-react";
 
-const testimonials = [
-  {
-    quote:
-      "Lucas is the most responsive landlord I\u2019ve ever had. When my faucet started dripping, I reported it and he had it fixed the next day. No hassle, no excuses.",
-    name: "Sarah M.",
-    unit: "Upper Unit Tenant",
-  },
-  {
-    quote:
-      "Two years in and my rent hasn\u2019t gone up once. He told me that up front and he\u2019s kept his word. That kind of trust is rare.",
-    name: "James T.",
-    unit: "Lower Unit Tenant",
-  },
-  {
-    quote:
-      "The property is always well-maintained. Snow gets cleared, the yard is taken care of, and if anything breaks, it gets fixed fast. Couldn\u2019t ask for more.",
-    name: "Jessica M.",
-    unit: "Former Tenant",
-  },
-];
+type Testimonial = { quote: string; name: string; unit: string };
+
+// EMPTY ON PURPOSE -- do not refill this with anything a tenant did not say.
+//
+// Until 2026-12-06 this held three invented quotes ("Sarah M.", "James T.",
+// "Jessica M."). The building has two units, so "Upper Unit Tenant" and
+// "Lower Unit Tenant" read as Jared Stankowski and David Gil -- words put in
+// the mouths of two identifiable, named people who never said them, on a site
+// that advertises rentals. That is the problem, not the marketing polish.
+//
+// Refill it only with a real review a real tenant gave permission to publish.
+// The section renders nothing while this is empty, so the homepage is correct
+// either way.
+const testimonials: Testimonial[] = [];
 
 export function TestimonialsSection() {
+  if (testimonials.length === 0) return null;
+
   return (
     <section className="py-20 lg:py-28 bg-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
