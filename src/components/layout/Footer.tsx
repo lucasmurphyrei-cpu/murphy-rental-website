@@ -97,6 +97,13 @@ export function Footer() {
             <div className="flex items-center gap-4 text-center sm:text-right">
               <span>Equal Housing Opportunity</span>
               <span>&bull;</span>
+              <Link
+                href="/privacy"
+                className="transition-colors duration-200 hover:text-amber focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber active:text-amber/80"
+              >
+                Privacy
+              </Link>
+              <span>&bull;</span>
               <span>This site is for informational purposes only and does not constitute legal advice.</span>
             </div>
           </div>
